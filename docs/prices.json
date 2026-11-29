@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-28T08:44:25.438604+00:00",
+  "scraped_at": "2026-11-29T08:25:09.102383+00:00",
   "products": [
     {
       "id": 1,
@@ -66,7 +66,7 @@
           "scraped_ok": true
         },
         "Xboom": {
-          "price": 139048,
+          "price": 166667,
           "url": "https://www.xboom.in/shop/drone-guide/recreational/dji-mini-2-se-drone-camera/",
           "scraped_ok": true
         },
@@ -310,7 +310,7 @@
           "scraped_ok": true
         },
         "Airytek": {
-          "price": 144999,
+          "price": 139999,
           "url": "https://airytek.com/dji-mini-5-pro-combo-plus/",
           "scraped_ok": true
         },
@@ -693,7 +693,7 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 64999,
+          "price": 5892,
           "url": "https://www.amazon.in/DJI-Batteries-MicroSD-Landing-Bundle/dp/B0D5J3FHCM",
           "scraped_ok": true
         },
@@ -1047,7 +1047,7 @@
           "scraped_ok": true
         },
         "Designinfo": {
-          "price": 9999,
+          "price": 9799,
           "url": "https://www.designinfo.in/p/dji-mic-mini-2-2-tx-1-rx-charging-case-combo-kit/",
           "scraped_ok": true
         }
@@ -1064,7 +1064,7 @@
           "scraped_ok": false
         },
         "Designinfo": {
-          "price": 8999,
+          "price": 7999,
           "url": "https://www.designinfo.in/p/dji-mic-mini-2-2-tx-1-mobile-rx-charging-case/",
           "scraped_ok": true
         }
@@ -1198,7 +1198,7 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 65000,
+          "price": 51990,
           "url": "https://www.amazon.in/dp/B0CS6J2648",
           "scraped_ok": true
         },
