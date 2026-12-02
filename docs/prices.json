@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-01T17:07:25.159405+00:00",
+  "scraped_at": "2026-12-02T22:30:06.863039+00:00",
   "products": [
     {
       "id": 1,
@@ -12,9 +12,9 @@
           "scraped_ok": true
         },
         "Xboom": {
-          "price": null,
+          "price": 46400,
           "url": "https://www.xboom.in/shop/brands/dji/dji-consumer-drone/dji-neo-fly-more-combo/",
-          "scraped_ok": false
+          "scraped_ok": true
         },
         "Everse": {
           "price": 49999,
@@ -66,7 +66,7 @@
           "scraped_ok": true
         },
         "Xboom": {
-          "price": 238095,
+          "price": 237143,
           "url": "https://www.xboom.in/shop/drone-guide/recreational/dji-mini-2-se-drone-camera/",
           "scraped_ok": true
         },
@@ -408,9 +408,9 @@
           "scraped_ok": true
         },
         "Xboom": {
-          "price": 468999,
+          "price": null,
           "url": "https://www.xboom.in/shop/brands/dji/dji-consumer-drone/dji-mavic-4-pro-512gb-creator-combo-dji-rc-pro-2/",
-          "scraped_ok": true
+          "scraped_ok": false
         },
         "Everse": {
           "price": 469999,
@@ -440,9 +440,9 @@
           "scraped_ok": true
         },
         "Xboom": {
-          "price": 65990,
+          "price": null,
           "url": "https://www.xboom.in/shop/drones/selfie-drone/dji-neo/dji-neo-2-4k-smart-drone/",
-          "scraped_ok": true
+          "scraped_ok": false
         },
         "Airytek": {
           "price": 57999,
@@ -693,9 +693,9 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 16082,
+          "price": null,
           "url": "https://www.amazon.in/DJI-Batteries-MicroSD-Landing-Bundle/dp/B0D5J3FHCM",
-          "scraped_ok": true
+          "scraped_ok": false
         },
         "Designinfo": {
           "price": 121999,
@@ -761,9 +761,9 @@
       "group": "v2",
       "prices": {
         "Amazon": {
-          "price": 45990,
+          "price": null,
           "url": "https://www.amazon.in/DJI-Osmo-Action-Adventure-Combo/dp/B0C783J9WC",
-          "scraped_ok": true
+          "scraped_ok": false
         },
         "Designinfo": {
           "price": 30999,
@@ -783,9 +783,9 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 45990,
+          "price": null,
           "url": "https://www.amazon.in/DJI-Adventure-Batteries-Stabilization-Touchscreens/dp/B07FW4CZZL",
-          "scraped_ok": true
+          "scraped_ok": false
         },
         "Designinfo": {
           "price": 39999,
@@ -805,9 +805,9 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 35990,
+          "price": null,
           "url": "https://www.amazon.in/DJI-Adventure-Variable-Aperture-Cold-Resistant/dp/B0FM3YTRGD",
-          "scraped_ok": true
+          "scraped_ok": false
         },
         "Designinfo": {
           "price": 47999,
@@ -1020,12 +1020,12 @@
       "group": "v2",
       "prices": {
         "Jetayu": {
-          "price": null,
+          "price": 22499,
           "url": "https://jetayugadgets.com/products/dji-mic-3-2-tx-1-rx-charging-case",
-          "scraped_ok": false
+          "scraped_ok": true
         },
         "Amazon": {
-          "price": 31150,
+          "price": 31100,
           "url": "https://www.amazon.in/DJI-Charging-Microphone-Recording-Anti-Interference/dp/B0FPG2MQSR",
           "scraped_ok": true
         }
@@ -1037,9 +1037,9 @@
       "group": "v2",
       "prices": {
         "Jetayu": {
-          "price": null,
+          "price": 9499,
           "url": "https://jetayugadgets.com/products/dji-mic-mini-2-2-tx-1-rx-charging-case",
-          "scraped_ok": false
+          "scraped_ok": true
         },
         "Amazon": {
           "price": 9100,
@@ -1088,9 +1088,9 @@
       "group": "v2",
       "prices": {
         "Jetayu": {
-          "price": null,
+          "price": 4999,
           "url": "https://jetayugadgets.com/products/dji-osmo-mobile-7",
-          "scraped_ok": false
+          "scraped_ok": true
         },
         "Amazon": {
           "price": 11990,
