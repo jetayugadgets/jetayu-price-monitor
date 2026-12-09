@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-08T11:43:19.112137+00:00",
+  "scraped_at": "2026-12-09T12:26:52.490275+00:00",
   "products": [
     {
       "id": 1,
@@ -66,7 +66,7 @@
           "scraped_ok": true
         },
         "Xboom": {
-          "price": 595238,
+          "price": 546667,
           "url": "https://www.xboom.in/shop/drone-guide/recreational/dji-mini-2-se-drone-camera/",
           "scraped_ok": true
         },
@@ -583,7 +583,7 @@
           "scraped_ok": true
         },
         "Everse": {
-          "price": 689000,
+          "price": 789000,
           "url": "https://everse.in/product/dji-matrice-4e-worry-free-plus-combo",
           "scraped_ok": true
         },
@@ -915,9 +915,9 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": null,
+          "price": 35990,
           "url": "https://www.amazon.in/DJI-Standard-Tracking-Touchscreen-Stabilized/dp/B0FKTBGNR8",
-          "scraped_ok": false
+          "scraped_ok": true
         },
         "Designinfo": {
           "price": 46999,
@@ -937,9 +937,9 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": null,
+          "price": 85920,
           "url": "https://www.amazon.in/DJI-Tracking-Wireless-Touchscreen-Stabilized/dp/B0FKT9K6CB",
-          "scraped_ok": false
+          "scraped_ok": true
         },
         "Designinfo": {
           "price": 56999,
@@ -959,9 +959,9 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": null,
+          "price": 52990,
           "url": "https://www.amazon.in/DJI-Dual-Lens-Wide-Angle-Stabilization-ActiveTrack/dp/B0H2MRDB2C",
-          "scraped_ok": false
+          "scraped_ok": true
         },
         "Designinfo": {
           "price": 67999,
@@ -981,9 +981,9 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": null,
+          "price": 3999,
           "url": "https://www.amazon.in/DJI-Osmo-Pocket-4P-Wide-Angle/dp/B0H8K1VM1Q",
-          "scraped_ok": false
+          "scraped_ok": true
         },
         "Designinfo": {
           "price": 74999,
@@ -1003,9 +1003,9 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": null,
+          "price": 9141,
           "url": "https://www.amazon.in/Wireless-Microphone-Recording-Cancelling-Smartphone/dp/B0H7JNZ8RL",
-          "scraped_ok": false
+          "scraped_ok": true
         },
         "Designinfo": {
           "price": 22999,
@@ -1042,7 +1042,7 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 8997,
+          "price": 9141,
           "url": "https://www.amazon.in/DJI-Mic-Mini-Charging-Case/dp/B0H8HTSNC1",
           "scraped_ok": true
         },
@@ -1176,12 +1176,12 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 51990,
+          "price": 55000,
           "url": "https://www.amazon.in/dp/B0CS6LC1ZQ",
           "scraped_ok": true
         },
         "Designinfo": {
-          "price": 37499,
+          "price": 39999,
           "url": "https://www.designinfo.in/p/dji-rs-4-gimbal-stabilizer/",
           "scraped_ok": true
         }
@@ -1198,12 +1198,12 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 65000,
+          "price": 51990,
           "url": "https://www.amazon.in/dp/B0CS6J2648",
           "scraped_ok": true
         },
         "Designinfo": {
-          "price": 76999,
+          "price": 72999,
           "url": "https://www.designinfo.in/p/dji-rs-4-pro-gimbal-stabilizer/",
           "scraped_ok": true
         }
