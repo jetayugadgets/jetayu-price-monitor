@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-12T15:26:58.884626+00:00",
+  "scraped_at": "2026-12-13T14:14:36.238304+00:00",
   "products": [
     {
       "id": 1,
@@ -693,7 +693,7 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 16082,
+          "price": 25000,
           "url": "https://www.amazon.in/DJI-Batteries-MicroSD-Landing-Bundle/dp/B0D5J3FHCM",
           "scraped_ok": true
         },
@@ -981,7 +981,7 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 3352,
+          "price": 3999,
           "url": "https://www.amazon.in/DJI-Osmo-Pocket-4P-Wide-Angle/dp/B0H8K1VM1Q",
           "scraped_ok": true
         },
@@ -1003,7 +1003,7 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 9288,
+          "price": 9300,
           "url": "https://www.amazon.in/Wireless-Microphone-Recording-Cancelling-Smartphone/dp/B0H7JNZ8RL",
           "scraped_ok": true
         },
@@ -1042,7 +1042,7 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 9288,
+          "price": 9300,
           "url": "https://www.amazon.in/DJI-Mic-Mini-Charging-Case/dp/B0H8HTSNC1",
           "scraped_ok": true
         },
