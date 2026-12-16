@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-15T20:05:31.268533+00:00",
+  "scraped_at": "2026-12-16T12:08:48.795887+00:00",
   "products": [
     {
       "id": 1,
@@ -32,9 +32,9 @@
           "scraped_ok": true
         },
         "Designinfo": {
-          "price": null,
+          "price": 34999,
           "url": "https://www.designinfo.in/p/dji-neo-fly-more-combo-3-batteries-remote-charging-hub/",
-          "scraped_ok": false
+          "scraped_ok": true
         }
       }
     },
@@ -49,7 +49,7 @@
           "scraped_ok": true
         },
         "Everse": {
-          "price": 29999,
+          "price": 35000,
           "url": "https://everse.in/product/dji-neo-no-rc",
           "scraped_ok": true
         }
@@ -66,7 +66,7 @@
           "scraped_ok": true
         },
         "Xboom": {
-          "price": 595238,
+          "price": 546667,
           "url": "https://www.xboom.in/shop/drone-guide/recreational/dji-mini-2-se-drone-camera/",
           "scraped_ok": true
         },
@@ -123,9 +123,9 @@
           "scraped_ok": true
         },
         "Designinfo": {
-          "price": null,
+          "price": 49999,
           "url": "https://www.designinfo.in/p/dji-mini-4k-drone-fly-more-combo-3-battery-charging-hub-kit/",
-          "scraped_ok": false
+          "scraped_ok": true
         }
       }
     },
@@ -256,9 +256,9 @@
           "scraped_ok": true
         },
         "Designinfo": {
-          "price": null,
+          "price": 104999,
           "url": "https://www.designinfo.in/p/dji-mini-4-pro-drone-plus-series-45-min-fly-more-combo-with-rc-2-controller/",
-          "scraped_ok": false
+          "scraped_ok": true
         }
       }
     },
@@ -283,9 +283,9 @@
           "scraped_ok": true
         },
         "Designinfo": {
-          "price": null,
+          "price": 115999,
           "url": "https://www.designinfo.in/p/dji-mini-5-pro-fly-more-combo-series-drone-36-min-battery/",
-          "scraped_ok": false
+          "scraped_ok": true
         }
       }
     },
@@ -455,9 +455,9 @@
           "scraped_ok": true
         },
         "Designinfo": {
-          "price": null,
+          "price": 49499,
           "url": "https://www.designinfo.in/p/dji-neo-2-fly-more-combo/",
-          "scraped_ok": false
+          "scraped_ok": true
         }
       }
     },
@@ -659,9 +659,9 @@
       "group": "v2",
       "prices": {
         "Amazon": {
-          "price": null,
+          "price": 49999,
           "url": "https://www.designinfo.in/p/dji-lito-1-drone-with-rc-n3-remote/",
-          "scraped_ok": false
+          "scraped_ok": true
         }
       }
     },
@@ -698,9 +698,9 @@
           "scraped_ok": true
         },
         "Designinfo": {
-          "price": null,
+          "price": 121999,
           "url": "https://www.designinfo.in/p/dji-avata-2-fpv-drone-with-3-battery-fly-more-combo/",
-          "scraped_ok": false
+          "scraped_ok": true
         }
       }
     },
@@ -749,9 +749,9 @@
           "scraped_ok": true
         },
         "Designinfo": {
-          "price": null,
+          "price": 109999,
           "url": "https://www.designinfo.in/p/dji-avata-360-motion-fly-more-combo-rc-motion-3-goggle-n3-3-batteries-kit/",
-          "scraped_ok": false
+          "scraped_ok": true
         }
       }
     },
@@ -942,9 +942,9 @@
           "scraped_ok": true
         },
         "Designinfo": {
-          "price": null,
+          "price": 56999,
           "url": "https://www.designinfo.in/p/dji-osmo-pocket-4-creator-combo/",
-          "scraped_ok": false
+          "scraped_ok": true
         }
       }
     },
@@ -986,9 +986,9 @@
           "scraped_ok": true
         },
         "Designinfo": {
-          "price": 74999,
+          "price": null,
           "url": "https://www.designinfo.in/p/dji-osmo-pocket-4p-vlog-combo/",
-          "scraped_ok": true
+          "scraped_ok": false
         }
       }
     },
@@ -1003,14 +1003,14 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 9245,
+          "price": 9205,
           "url": "https://www.amazon.in/Wireless-Microphone-Recording-Cancelling-Smartphone/dp/B0H7JNZ8RL",
           "scraped_ok": true
         },
         "Designinfo": {
-          "price": null,
+          "price": 22999,
           "url": "https://www.designinfo.in/p/dji-mic-2-2tx-1rx_-new-2024/",
-          "scraped_ok": false
+          "scraped_ok": true
         }
       }
     },
@@ -1042,7 +1042,7 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 9245,
+          "price": 9205,
           "url": "https://www.amazon.in/DJI-Mic-Mini-Charging-Case/dp/B0H8HTSNC1",
           "scraped_ok": true
         },
@@ -1115,7 +1115,7 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 11990,
+          "price": 9590,
           "url": "https://www.amazon.in/DJI-Stabilizer-Tracking-Lighting-Extension/dp/B07FTG84SW",
           "scraped_ok": true
         },
