@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-19T05:58:52.440754+00:00",
+  "scraped_at": "2026-12-20T05:57:32.574428+00:00",
   "products": [
     {
       "id": 1,
@@ -66,7 +66,7 @@
           "scraped_ok": true
         },
         "Xboom": {
-          "price": 653810,
+          "price": 123810,
           "url": "https://www.xboom.in/shop/drone-guide/recreational/dji-mini-2-se-drone-camera/",
           "scraped_ok": true
         },
@@ -761,7 +761,7 @@
       "group": "v2",
       "prices": {
         "Amazon": {
-          "price": 35990,
+          "price": 45990,
           "url": "https://www.amazon.in/DJI-Osmo-Action-Adventure-Combo/dp/B0C783J9WC",
           "scraped_ok": true
         },
@@ -898,7 +898,7 @@
           "scraped_ok": true
         },
         "Designinfo": {
-          "price": 40999,
+          "price": 42999,
           "url": "https://www.designinfo.in/p/dji-osmo-pocket-3-creator-combo-new-2023-gst-billing/",
           "scraped_ok": true
         }
@@ -910,7 +910,7 @@
       "group": "v2",
       "prices": {
         "Jetayu": {
-          "price": 43999,
+          "price": 53499,
           "url": "https://jetayugadgets.com/products/dji-osmo-pocket-4-standard-combo",
           "scraped_ok": true
         },
@@ -932,7 +932,7 @@
       "group": "v2",
       "prices": {
         "Jetayu": {
-          "price": 58499,
+          "price": 57999,
           "url": "https://jetayugadgets.com/products/dji-osmo-pocket-4-creator-combo",
           "scraped_ok": true
         },
@@ -954,7 +954,7 @@
       "group": "v2",
       "prices": {
         "Jetayu": {
-          "price": 63499,
+          "price": 68999,
           "url": "https://jetayugadgets.com/products/dji-osmo-pocket-4p-standard-combo",
           "scraped_ok": true
         },
@@ -976,12 +976,12 @@
       "group": "v2",
       "prices": {
         "Jetayu": {
-          "price": 66999,
+          "price": 78499,
           "url": "https://www.jetayugadgets.com/products/dji-osmo-pocket-4p-vlog-combo-creator-combo",
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 3352,
+          "price": 3999,
           "url": "https://www.amazon.in/DJI-Osmo-Pocket-4P-Wide-Angle/dp/B0H8K1VM1Q",
           "scraped_ok": true
         },
@@ -1003,7 +1003,7 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 9400,
+          "price": 9345,
           "url": "https://www.amazon.in/Wireless-Microphone-Recording-Cancelling-Smartphone/dp/B0H7JNZ8RL",
           "scraped_ok": true
         },
@@ -1020,7 +1020,7 @@
       "group": "v2",
       "prices": {
         "Jetayu": {
-          "price": 22499,
+          "price": 21499,
           "url": "https://jetayugadgets.com/products/dji-mic-3-2-tx-1-rx-charging-case",
           "scraped_ok": true
         },
@@ -1037,12 +1037,12 @@
       "group": "v2",
       "prices": {
         "Jetayu": {
-          "price": 9499,
+          "price": 9999,
           "url": "https://jetayugadgets.com/products/dji-mic-mini-2-2-tx-1-rx-charging-case",
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 9400,
+          "price": 9345,
           "url": "https://www.amazon.in/DJI-Mic-Mini-Charging-Case/dp/B0H8HTSNC1",
           "scraped_ok": true
         },
@@ -1176,7 +1176,7 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 55000,
+          "price": 3731,
           "url": "https://www.amazon.in/dp/B0CS6LC1ZQ",
           "scraped_ok": true
         },
