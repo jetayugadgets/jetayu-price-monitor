@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-26T07:02:46.185986+00:00",
+  "scraped_at": "2026-12-27T06:55:22.854515+00:00",
   "products": [
     {
       "id": 1,
@@ -209,9 +209,9 @@
           "scraped_ok": true
         },
         "Xboom": {
-          "price": null,
+          "price": 113400,
           "url": "https://www.xboom.in/shop/brands/dji/dji-consumer-drone/dji-mini-4-pro-fly-more-combo-37-min/",
-          "scraped_ok": false
+          "scraped_ok": true
         },
         "Airytek": {
           "price": 104999,
@@ -1003,7 +1003,7 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 8997,
+          "price": 9093,
           "url": "https://www.amazon.in/Wireless-Microphone-Recording-Cancelling-Smartphone/dp/B0H7JNZ8RL",
           "scraped_ok": true
         },
@@ -1025,7 +1025,7 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 8997,
+          "price": 9093,
           "url": "https://www.amazon.in/DJI-Charging-Microphone-Recording-Anti-Interference/dp/B0FPG2MQSR",
           "scraped_ok": true
         }
