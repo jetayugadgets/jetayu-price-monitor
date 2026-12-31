@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-30T07:43:16.626889+00:00",
+  "scraped_at": "2026-12-31T07:45:56.254181+00:00",
   "products": [
     {
       "id": 1,
@@ -1025,7 +1025,7 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 9300,
+          "price": 9200,
           "url": "https://www.amazon.in/DJI-Charging-Microphone-Recording-Anti-Interference/dp/B0FPG2MQSR",
           "scraped_ok": true
         }
@@ -1042,7 +1042,7 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 10999,
+          "price": 8647,
           "url": "https://www.amazon.in/DJI-Mic-Mini-Charging-Case/dp/B0H8HTSNC1",
           "scraped_ok": true
         },
