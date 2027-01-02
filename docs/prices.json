@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2027-01-01T07:57:11.843220+00:00",
+  "scraped_at": "2027-01-02T07:36:20.260828+00:00",
   "products": [
     {
       "id": 1,
@@ -66,7 +66,7 @@
           "scraped_ok": true
         },
         "Xboom": {
-          "price": 119048,
+          "price": 188571,
           "url": "https://www.xboom.in/shop/drone-guide/recreational/dji-mini-2-se-drone-camera/",
           "scraped_ok": true
         },
@@ -509,9 +509,9 @@
           "scraped_ok": true
         },
         "Xboom": {
-          "price": null,
+          "price": 64900,
           "url": "https://www.xboom.in/shop/brands/dji/dji-consumer-drone/dji-neo-motion-fly-more-combo/",
-          "scraped_ok": false
+          "scraped_ok": true
         },
         "Everse": {
           "price": 63999,
@@ -546,9 +546,9 @@
           "scraped_ok": true
         },
         "Xboom": {
-          "price": null,
+          "price": 712950,
           "url": "https://www.xboom.in/shop/drones/drones-series/matrice-series/dji-matrice-4t/",
-          "scraped_ok": false
+          "scraped_ok": true
         },
         "Everse": {
           "price": 867999,
@@ -1042,9 +1042,9 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": null,
+          "price": 9690,
           "url": "https://www.amazon.in/DJI-Mic-Mini-Charging-Case/dp/B0H8HTSNC1",
-          "scraped_ok": false
+          "scraped_ok": true
         },
         "Designinfo": {
           "price": null,
@@ -1093,7 +1093,7 @@
           "scraped_ok": true
         },
         "Amazon": {
-          "price": 11990,
+          "price": 5999,
           "url": "https://www.amazon.in/dp/B07FSS4R16",
           "scraped_ok": true
         },
